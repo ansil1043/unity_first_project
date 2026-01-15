@@ -1,0 +1,8 @@
+{
+  "levels": [
+    { "id": 0, "scene": "start" },
+    { "id": 1, "scene": "level 1" },
+    { "id": 2, "scene": "level 2" },
+    { "id": 3, "scene": "Game over" }
+  ]
+}

@@ -1,0 +1,112 @@
+# =============================================================================
+# MAGIC PEARL DOODLES — OFFICIAL .gitignore (Unity 6 – 2025)
+# Based on: https://github.com/github/gitignore/blob/main/Unity.gitignore
+# + Unity 6 additions + security + performance hardening
+# =============================================================================
+
+# ── Unity generated folders (case-insensitive) ─────────────────────────────
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds?/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ── Unity 6 specific caches (huge & machine-specific) ───────────────────────
+[Ll]ibrary/ShaderCache/
+[Ll]ibrary/GiCache/
+[Ll]ibrary/ArtifactDB/
+[Ll]ibrary/SourceAssetDB/
+[Ll]ibrary/BurstCache/
+[Ll]ibrary/PackageCache/
+[Ll]ibrary/PreviewCache/
+[Ll]ibrary/AssetImportState/
+
+# ── Memory & profiling captures (can contain secrets!) ─────────────────────
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Pp]rofilerData/
+
+# ── Build outputs ───────────────────────────────────────────────────────────
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.zip
+[Dd]ebug/
+[Rr]elease/
+[Xx]86/
+[Xx]64/
+
+# ── Gradle & Android ────────────────────────────────────────────────────────
+.gradle/
+
+# ── IDEs & editors ──────────────────────────────────────────────────────────
+.idea/
+.vs/
+.vscode/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+ExportedObj/
+.consulo/
+
+# ── Unity meta junk ─────────────────────────────────────────────────────────
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ── Crash & analytics reports ───────────────────────────────────────────────
+sysinfo.txt
+/[Ll]ibrary/UnityAnalytics/
+CrashReports/
+crashlytics-build.properties
+
+# ── Addressables & StreamingAssets ──────────────────────────────────────────
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+
+# ── Asset Store / third-party plugins (uncomment if used) ───────────────────
+# /[Aa]ssets/AssetStoreTools*
+# /[Aa]ssets/Plugins/Editor/JetBrains*
+# /[Aa]ssets/Plugins/Steamworks.NET*
+# /[Aa]ssets/Plugins/Firebase*
+
+# ── NEVER commit machine-specific project settings ─────────────────────────
+/ProjectSettings/EditorBuildSettings.asset
+/ProjectSettings/EditorSettings.asset
+/ProjectSettings/InputManager.asset
+/ProjectSettings/TagManager.asset
+/ProjectSettings/GraphicsSettings.asset
+/ProjectSettings/XRSettings.asset
+/ProjectSettings/ProjectSettings.asset
+
+# ── Misc temp / OS files ────────────────────────────────────────────────────
+*.log
+*.bak
+*.swp
+*.tmp
+*.utmp
+Session.vim
+.DS_Store
+*.mp4
+*.history
+
+# ── Local testing / server data (if you ever run Playmode server) ───────────
+ServerData/
+
+# ── End of file ─────────────────────────────────────────────────────────────
